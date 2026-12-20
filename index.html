@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>工程人 · 个人档案</title>
+  <style>
+    :root {
+      --bg: #f5f7fa;
+      --card: #ffffff;
+      --text: #1f2933;
+      --muted: #616e7c;
+      --accent: #2563a8;
+      --line: #e4e7eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 16px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Microsoft YaHei", sans-serif;
+      line-height: 1.7;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 28px 30px;
+      margin-bottom: 22px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 28px;
+    }
+    .tagline {
+      color: var(--muted);
+      margin: 0 0 20px;
+    }
+    h2 {
+      font-size: 18px;
+      margin: 0 0 14px;
+      color: var(--accent);
+    }
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+    li { margin: 6px 0; }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    td {
+      padding: 10px 8px;
+      border-bottom: 1px solid var(--line);
+    }
+    td:first-child { white-space: nowrap; }
+    .footer {
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="card">
+      <h1>工程人 · 个人档案</h1>
+      <p class="tagline">工程技术岗 · 商业物业工程管理 · 济南</p>
+      <p>商业物业工程管理、工程查验、设备与消防管理、能耗与水损分析；一级建造师（2012 年取得）。</p>
+    </section>
+
+    <section class="card">
+      <h2>档案索引</h2>
+      <table>
+        <tr>
+          <td><a href="./aboutme.md">aboutme.md</a></td>
+          <td>自我介绍：基本信息、职业概况、负责方向与兴趣</td>
+        </tr>
+        <tr>
+          <td><a href="./writing-style.md">writing-style.md</a></td>
+          <td>写作风格：表达原则、表达习惯与排版偏好</td>
+        </tr>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>关注方向</h2>
+      <ul>
+        <li>物业工程管理：方案编制、工程查验、设备与消防台账</li>
+        <li>制度建设：特种设备管控、电梯安全管理制度与上墙分牌</li>
+        <li>能耗与水损分析：总表 / 分表核对、夜间流量法异常排查</li>
+        <li>职业发展：高级职称申报、工程类专家平台认证、AI 辅助工程资料处理</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>写作与交付原则</h2>
+      <ul>
+        <li>事实优先：没有把握明确标注不确定，不臆测。</li>
+        <li>数据有据：数字、规范条文标注可验证来源。</li>
+        <li>结果可直接使用：产出以可执行、可交付为准。</li>
+      </ul>
+    </section>
+
+    <p class="footer">本仓库为个人工作与学习记录，敏感信息不在公开页面披露。</p>
+  </div>
+</body>
+</html>
