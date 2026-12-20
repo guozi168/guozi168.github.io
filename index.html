@@ -35,13 +35,30 @@
       margin-bottom: 22px;
       box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
     }
+    .hero {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+    .avatar {
+      width: 88px;
+      height: 88px;
+      border-radius: 50%;
+      background: #e8eef5;
+      color: var(--muted);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 32px;
+      flex-shrink: 0;
+    }
     h1 {
       margin: 0 0 6px;
       font-size: 28px;
     }
     .tagline {
       color: var(--muted);
-      margin: 0 0 20px;
+      margin: 0;
     }
     h2 {
       font-size: 18px;
@@ -67,19 +84,74 @@
       border-bottom: 1px solid var(--line);
     }
     td:first-child { white-space: nowrap; }
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 10px 24px;
+    }
+    .meta-grid div { color: var(--text); }
+    .meta-grid b { color: var(--muted); }
     .footer {
       color: var(--muted);
       font-size: 13px;
       text-align: center;
     }
+    @media (max-width: 560px) {
+      .hero { flex-direction: column; text-align: center; }
+    }
   </style>
 </head>
 <body>
   <div class="container">
+
     <section class="card">
-      <h1>工程人 · 个人档案</h1>
-      <p class="tagline">工程技术岗 · 商业物业工程管理 · 济南</p>
-      <p>商业物业工程管理、工程查验、设备与消防管理、能耗与水损分析；一级建造师（2012 年取得）。</p>
+      <div class="hero">
+        <div class="avatar">工</div>
+        <div>
+          <h1>工程人 · 个人档案</h1>
+          <p class="tagline">工程技术岗 · 商业物业工程管理 · 济南</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>基本信息</h2>
+      <div class="meta-grid">
+        <div><b>身份：</b>工程技术岗，商业物业工程管理方向</div>
+        <div><b>所在地：</b>山东济南</div>
+        <div><b>专业资质：</b>一级建造师（2012 年取得）</div>
+        <div><b>工作领域：</b>商业物业工程管理、工程查验、设备与消防管理、经营测算</div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>职业概况</h2>
+      <p>长期从事商业物业工程管理相关工作，围绕在管商业项目推进工程方案编制、工程查验、设备台账与消防制度建设、用水能耗分析及经营测算等工作。</p>
+      <ul>
+        <li><b>物业工程管理：</b>物业管理方案编制、工程查验（土建、给排水消防、电气、绿化、钥匙移交）、设备与消防台账维护</li>
+        <li><b>制度建设：</b>特种设备日管控 / 周排查 / 月调度制度、电梯安全管理制度的编制与上墙分牌</li>
+        <li><b>能耗与水损分析：</b>基于总表 / 分表数据、分区结构与夜间流量法开展水损与异常分析</li>
+        <li><b>项目交付配合：</b>分批次交付项目的界面划分、能耗承担、维保与绿化养护边界梳理</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>职业发展关注点</h2>
+      <ul>
+        <li>高级职称申报路径（一级建造师直评副高等渠道）</li>
+        <li>工程类专家平台认证与技术服务接单</li>
+        <li>注册类执业资格的报考条件、含金量与备考规划</li>
+        <li>消防设施操作员、注册消防工程师等证书的官方查询与成绩规则</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>兴趣方向</h2>
+      <ul>
+        <li>AI 工具辅助工程资料处理与交付（Word / Excel / PDF / CAD 图纸）</li>
+        <li>个人知识库与资料沉淀体系搭建</li>
+        <li>工程规范、设备标准与消防技术知识持续学习</li>
+      </ul>
     </section>
 
     <section class="card">
@@ -97,16 +169,6 @@
     </section>
 
     <section class="card">
-      <h2>关注方向</h2>
-      <ul>
-        <li>物业工程管理：方案编制、工程查验、设备与消防台账</li>
-        <li>制度建设：特种设备管控、电梯安全管理制度与上墙分牌</li>
-        <li>能耗与水损分析：总表 / 分表核对、夜间流量法异常排查</li>
-        <li>职业发展：高级职称申报、工程类专家平台认证、AI 辅助工程资料处理</li>
-      </ul>
-    </section>
-
-    <section class="card">
       <h2>写作与交付原则</h2>
       <ul>
         <li>事实优先：没有把握明确标注不确定，不臆测。</li>
@@ -115,7 +177,7 @@
       </ul>
     </section>
 
-    <p class="footer">本仓库为个人工作与学习记录，敏感信息不在公开页面披露。</p>
+    <p class="footer">本仓库为个人工作与学习记录，具体项目、单位信息以内部资料为准；联系方式、完整履历等敏感信息不在公开页面披露。</p>
   </div>
 </body>
 </html>
