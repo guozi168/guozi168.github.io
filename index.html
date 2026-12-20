@@ -41,15 +41,11 @@
       gap: 22px;
     }
     .avatar {
-      width: 88px;
-      height: 88px;
+      width: 96px;
+      height: 96px;
       border-radius: 50%;
+      object-fit: cover;
       background: #e8eef5;
-      color: var(--muted);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 32px;
       flex-shrink: 0;
     }
     h1 {
@@ -91,6 +87,11 @@
     }
     .meta-grid div { color: var(--text); }
     .meta-grid b { color: var(--muted); }
+    .contact-phone {
+      font-size: 18px;
+      letter-spacing: 1px;
+      color: var(--text);
+    }
     .footer {
       color: var(--muted);
       font-size: 13px;
@@ -106,7 +107,7 @@
 
     <section class="card">
       <div class="hero">
-        <div class="avatar">工</div>
+        <img class="avatar" src="./assets/avatar.jpg" alt="个人头像" />
         <div>
           <h1>工程人 · 个人档案</h1>
           <p class="tagline">工程技术岗 · 商业物业工程管理 · 济南</p>
@@ -121,6 +122,7 @@
         <div><b>所在地：</b>山东济南</div>
         <div><b>专业资质：</b>一级建造师（2012 年取得）</div>
         <div><b>工作领域：</b>商业物业工程管理、工程查验、设备与消防管理、经营测算</div>
+        <div><b>联系电话：</b><span class="contact-phone">13963430172</span></div>
       </div>
     </section>
 
@@ -177,7 +179,7 @@
       </ul>
     </section>
 
-    <p class="footer">本仓库为个人工作与学习记录，具体项目、单位信息以内部资料为准；联系方式、完整履历等敏感信息不在公开页面披露。</p>
+    <p class="footer">本仓库为个人工作与学习记录，具体项目、单位信息以内部资料为准。</p>
   </div>
 </body>
 </html>
