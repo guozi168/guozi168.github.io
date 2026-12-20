@@ -1,6 +1,6 @@
 # 关于我
 
-![个人头像](./assets/avatar.jpg)
+![个人头像](https://avatars.githubusercontent.com/u/368512825?v=4)
 
 ## 基本信息
 
