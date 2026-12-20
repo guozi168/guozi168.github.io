@@ -1,6 +1,6 @@
 # 工程人 · 个人档案
 
-![个人头像](./assets/avatar.jpg)
+![个人头像](https://avatars.githubusercontent.com/u/368512825?v=4)
 
 > 工程技术岗 · 商业物业工程管理 · 济南
 
